@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://blog.320360.xyz/2026/12/02/7a5962e355ab/</loc>
+    
+    <lastmod>2026-12-02</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.320360.xyz/2026/11/22/e608eb91d2b0/</loc>
     
     <lastmod>2026-11-22</lastmod>
@@ -58,7 +67,7 @@
 
   <url>
     <loc>https://blog.320360.xyz/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
